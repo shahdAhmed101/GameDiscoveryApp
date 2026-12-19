@@ -1,0 +1,13 @@
+.dart_tool/
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+*.iml
+.gradle/
+local.properties
+key.properties
+lib/core/secrets.dart
+env.json
